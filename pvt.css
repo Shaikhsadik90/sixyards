@@ -1,0 +1,276 @@
+/* 
+body {
+    font-family: 'Georgia', serif;
+    margin: 0;
+    padding: 0;
+    background: #faf5f0;
+    color: #4b2e1e;
+    line-height: 1.7;
+  }
+  
+  .policy-header {
+    background: linear-gradient(135deg, #a47551, #7b4a2d);
+    color: #fff;
+    text-align: center;
+    padding: 3rem 1rem 2rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+  
+  .policy-header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .policy-header .last-revised {
+    font-style: italic;
+    font-size: 1rem;
+    opacity: 0.9;
+  }
+  
+  .policy-container {
+    max-width: 850px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  }
+  
+  .policy-container section {
+    padding: 2rem 0;
+    border-bottom: 1px solid #e6d9cf;
+  }
+  
+  .policy-container section:last-child {
+    border-bottom: none;
+  }
+  
+  .policy-container h2 {
+    font-size: 1.6rem;
+    margin-bottom: 0.8rem;
+    color: #7b4a2d;
+    border-left: 4px solid #a47551;
+    padding-left: 10px;
+  }
+  
+  .policy-container p,
+  .policy-container ul {
+    font-size: 1.05rem;
+    margin: 0.5rem 0;
+  }
+  
+  .policy-container ul {
+    padding-left: 1.5rem;
+  }
+  
+  .policy-footer {
+    text-align: center;
+    padding: 1.5rem;
+    background: #7b4a2d;
+    color: #fff;
+    margin-top: 2rem;
+    font-size: 0.9rem;
+    letter-spacing: 0.5px;
+  }
+   */
+/* Global Styles */
+
+.marquee {
+    background: linear-gradient(to right, #b08968, rgb(20, 10, 3) 0%, #7f5539);            color: #fff;
+    padding: 10px 0;
+    font-size: 1rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+body {
+    font-family: 'Georgia', 'Times New Roman', serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.8;
+    background: linear-gradient(to bottom, #fdf7f1, #f5e1c8);
+    color: #2e2b29;
+    animation: fadeIn 1s ease-in-out;
+}
+
+
+.policy-header {
+    background: linear-gradient(135deg, #fffaf0, #f3e7e9, #e9d4c7);
+    color: #2e2b29;
+    text-align: center;
+    padding: 1.5rem 1.8rem;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    border-bottom-left-radius: 50% 15%;
+    border-bottom-right-radius: 50% 15%;
+    animation: slideDown 1s ease;
+}
+
+
+.policy-header h1 { 
+    font-size: 2.5rem;
+    margin-bottom: 0.6rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.policy-header p {
+    font-size: 1.1rem;
+    font-style: italic;
+    opacity: 0.9;
+    margin: 0;
+}
+
+/* Content Container */
+.policy-container {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background: #ffffff url('https://www.transparenttextures.com/patterns/paper-fibers.png');
+    background-size: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Drop Cap */
+.policy-container p:first-letter {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #b98b5f;
+    float: left;
+    margin-right: 8px;
+    line-height: 1;
+}
+
+/* Decorative Section Divider */
+.policy-container section::after {
+    content: "";
+    display: block;
+    margin: 1.5rem auto 0;
+    width: 80px;
+    height: 4px;
+    border-radius: 3px;
+    background: linear-gradient(90deg, #b98b5f, #8b5e3c, #b98b5f);
+}
+
+/* Headings */
+.policy-container h2 {
+    margin-top: 2rem;
+    text-align: left;
+    font-size: 1.6rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.policy-container h2:hover {
+    color: #b98b5f;
+    transform: scale(1.05);
+}
+
+/* Stylish List Items */
+.policy-container ul {
+    margin: 1rem 0;
+    padding-left: 0;
+}
+
+.policy-container li {
+    list-style: none;
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 0.8rem;
+}
+
+.policy-container li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #b98b5f;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* Scroll Reveal */
+.policy-container section {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: reveal 0.8s ease forwards;
+}
+
+.policy-container section:nth-child(1) { animation-delay: 0.2s; }
+.policy-container section:nth-child(2) { animation-delay: 0.4s; }
+.policy-container section:nth-child(3) { animation-delay: 0.6s; }
+.policy-container section:nth-child(4) { animation-delay: 0.8s; }
+
+/* Footer */
+.policy-footer {
+    text-align: center;
+    padding: 1.8rem;
+    margin-top: 3rem;
+    background: linear-gradient(135deg, #8b5e3c, #5c4033);
+    color: #fff;
+    font-size: 0.95rem;
+    border-top-left-radius: 25% 10%;
+    border-top-right-radius: 25% 10%;
+    box-shadow: 0 -8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideDown {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes reveal {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 768px) {
+    .policy-header {
+        padding: 2.5rem 1rem;
+    }
+
+    .policy-header h1 {
+        font-size: 2rem;
+    }
+
+    .policy-container {
+        margin: 1rem;
+        padding: 1rem;
+    }
+
+    .policy-container h2 {
+        font-size: 1.3rem;
+    }
+
+    .policy-footer {
+        font-size: 0.85rem;
+        padding: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .policy-header h1 {
+        font-size: 1.6rem;
+    }
+
+    .policy-header p {
+        font-size: 0.95rem;
+    }
+
+    .policy-container {
+        margin: 0.5rem;
+        padding: 0.8rem;
+    }
+
+    .policy-container h2 {
+        font-size: 1.1rem;
+    }
+
+    .policy-container p {
+        font-size: 0.9rem;
+    }
+}

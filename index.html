@@ -1,0 +1,864 @@
+<!-- Modified index.html -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>6 Yards by Bhoomi</title>
+  <link rel="icon" href="favicon.ico" />
+  <link rel="stylesheet" href="https://use.typekit.net/lpe8txe.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="loader.css">
+  <link rel="stylesheet" href="About.css">
+  <link rel="stylesheet" href="pvt.css">
+
+
+  <script>
+    document.documentElement.className = "js";
+    var supportsCssVars = function () {
+      var e,
+        t = document.createElement("style");
+      return (
+        (t.innerHTML = "root: { --tmp-var: bold; }"),
+        document.head.appendChild(t),
+        (e = !!(
+          window.CSS &&
+          window.CSS.supports &&
+          window.CSS.supports("font-weight", "var(--tmp-var)")
+        )),
+        t.parentNode.removeChild(t),
+        e
+      );
+    };
+    supportsCssVars() ||
+      alert(
+        "Please view this demo in a modern browser that supports CSS Variables."
+      );
+  </script>
+</head>
+
+<body>
+  <div id="navbar-container"></div>
+
+  <div class="loader">
+    <div class="loader__fabric" id="fabricContainer"></div>
+
+    <div class="loader__container">
+      <div class="loader__logo">
+        <img src="https://placehold.co/220x220/ffffff/5c1a1b?text=6+Yards+Logo&font=playfair-display"
+          alt="6 Yards by Bhoomi" id="logoImage">
+      </div>
+
+      <div class="loader__text">Weaving Tradition with Contemporary Elegance</div>
+
+      <div class="loader__progress-container">
+        <div class="loader__progress-bar" id="progressBar"></div>
+      </div>
+
+      <div class="loader__progress-dots">
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+      </div>
+
+      <div class="loader__percentage" id="percentage">0%</div>
+    </div>
+
+    <div class="loader__message" id="loadingMessage">Initializing</div>
+
+    <!-- Saree drape elements -->
+    <div class="saree-drape" style="left: 15%; height: 40px; animation-delay: 0s;"></div>
+    <div class="saree-drape" style="left: 30%; height: 60px; animation-delay: 0.4s;"></div>
+    <div class="saree-drape" style="left: 50%; height: 80px; animation-delay: 0.8s;"></div>
+    <div class="saree-drape" style="left: 70%; height: 60px; animation-delay: 1.2s;"></div>
+    <div class="saree-drape" style="left: 85%; height: 40px; animation-delay: 1.6s;"></div>
+  </div>
+
+  <div class="cursor"></div>
+
+  <div id="main">
+    <!-- <div id="page1">
+        <div class="content">
+          <img class="content__img" src="images/sadi1.webp" alt="Some image" />
+          <img class="content__img" src="images/sadi2.webp" alt="Some image" />
+          <img class="content__img" src="images/sadi3.webp" alt="Some image" />
+          <img class="content__img" src="images/sadi4.webp" alt="Some image" />
+          <img class="content__img" src="images/sadi5.webp" alt="Some image" />
+          <img class="content__img" src="images/sadi6.webp" alt="Some image" />
+          <img class="content__img" src="images/sadi7.webp" alt="Some image" />
+          <img class="content__img" src="images/sadi8.webp" alt="Some image" />
+          <img class="content__img" src="images/sadi9.webp" alt="Some image" />
+          <img class="content__img" src="images/sadi10.webp" alt="Some image" />
+          <h3 class="content__title">
+            WEAR THE TREND <br />
+            WITH BHOOMI
+          </h3>
+        </div>
+      </div> -->
+
+
+    <div id="page2">
+      <h1>Sarees.</h1>
+      <h1>Soul. Style.</h1>
+      </h1>
+      <div id="video-container">
+        <video autoplay loop muted src="videos/promo.mp4"></video>
+      </div>
+    </div>
+
+    <section id="page3">
+      <!-- Section Title -->
+      <!-- Header -->
+      <div id="p3header">
+        <h2 class="section-title">Featured Products</h2>
+      </div>
+      <div id="p3title">
+        <div class="left">Shop Local.</div>
+        <div class="right">Shine Global.</div>
+      </div>
+
+      <!-- Divider -->
+      <div class="divider"></div>
+
+      <!-- Products -->
+      <div class="products">
+        <!-- Product Item -->
+        <div class="elem">
+          <div class="image-wrapper">
+            <img src="images/sadi1.webp" alt="Saadi 1" class="active" />
+            <img src="images/sadi2.webp" alt="Saadi 1 alternate" class="hidden" />
+            <button class="toggle-btn" type="button" aria-label="Toggle product image">
+              <!-- Centered SVG Chevron -->
+              <svg class="chev" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="info-mask">
+              <div class="product-name">Product One</div>
+              <div class="product-desc">Elegant design, crafted with care.</div>
+              <div class="product-price">$49.99</div>
+              <button class="cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Item -->
+        <div class="elem">
+          <div class="image-wrapper">
+            <img src="images/sadi3.webp" alt="Saadi 2" class="active" />
+            <img src="images/sadi4.webp" alt="Saadi 2 alternate" class="hidden" />
+            <button class="toggle-btn" type="button" aria-label="Toggle product image">
+              <!-- Centered SVG Chevron -->
+              <svg class="chev" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="info-mask">
+              <div class="product-name">Product Two</div>
+              <div class="product-desc">Minimal, timeless, perfect fit.</div>
+              <div class="product-price">$69.99</div>
+              <button class="cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Item -->
+        <div class="elem">
+          <div class="image-wrapper">
+            <img src="images/sadi5.webp" alt="Sadi 3" class="active" />
+            <img src="images/sadi6.webp" alt="Sadi 3 alternate" class="hidden" />
+            <button class="toggle-btn" type="button" aria-label="Toggle product image">
+              <!-- Centered SVG Chevron -->
+              <svg class="chev" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="info-mask">
+              <div class="product-name">Product Three</div>
+              <div class="product-desc">Crafted for comfort & durability.</div>
+              <div class="product-price">$89.99</div>
+              <button class="cart-btn">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <div id="page4">
+      <div class="section-title">🌸 Collections Products 🌸</div>
+
+      <div class="container">
+        <!-- <h1 class="main-heading">Collections Products</h1> -->
+
+        <div class="product-grid">
+          <!-- Product 1 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/sadi1.webp" alt="Gold Ivory Moon Garden Tissue Saree" class="active" loading="lazy">
+              <img src="images/sadi2.webp" alt="Gold Ivory Moon Garden Tissue Saree - View 2" loading="lazy">
+
+              <div class="image-nav-btn" onclick="nextImage(this)">
+                <svg viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </div>
+
+              <div class="image-indicators">
+                <div class="indicator-dot active" onclick="showImage(this, 0)"></div>
+                <div class="indicator-dot" onclick="showImage(this, 1)"></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <button class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+              <h3 class="product-title">Gold Ivory Moon Garden Tissue Saree</h3>
+              <p class="product-price">Rs. 26,000</p>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/sadi3.webp" alt="Mauve Moon Garden Tissue Saree" class="active" loading="lazy">
+              <img src="images/sadi4.webp" alt="Mauve Moon Garden Tissue Saree - View 2" loading="lazy">
+
+              <div class="image-nav-btn" onclick="nextImage(this)">
+                <svg viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </div>
+
+              <div class="image-indicators">
+                <div class="indicator-dot active" onclick="showImage(this, 0)"></div>
+                <div class="indicator-dot" onclick="showImage(this, 1)"></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <button class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+              <h3 class="product-title">Mauve Moon Garden Tissue Saree</h3>
+              <p class="product-price">Rs. 35,000</p>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/sadi5.webp" alt="Red Fern Flame Saree" class="active" loading="lazy">
+              <img src="images/sadi6.webp" alt="Red Fern Flame Saree - View 2" loading="lazy">
+
+              <div class="image-nav-btn" onclick="nextImage(this)">
+                <svg viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </div>
+
+              <div class="image-indicators">
+                <div class="indicator-dot active" onclick="showImage(this, 0)"></div>
+                <div class="indicator-dot" onclick="showImage(this, 1)"></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <button class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+              <h3 class="product-title">Red Fern Flame Saree</h3>
+              <p class="product-price">Rs. 24,000</p>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/sadi7.webp" alt="Pink Crane Dawn Saree" class="active" loading="lazy">
+              <img src="images/sadi8.webp" alt="Pink Crane Dawn Saree - View 2" loading="lazy">
+
+              <div class="image-nav-btn" onclick="nextImage(this)">
+                <svg viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </div>
+
+              <div class="image-indicators">
+                <div class="indicator-dot active" onclick="showImage(this, 0)"></div>
+                <div class="indicator-dot" onclick="showImage(this, 1)"></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <button class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+              <h3 class="product-title">Pink Crane Dawn Saree</h3>
+              <p class="product-price">Rs. 26,000</p>
+            </div>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/sadi9.webp" alt="Royal Blue Silk Saree" class="active" loading="lazy">
+              <img src="images/sadi10.webp" alt="Royal Blue Silk Saree - View 2" loading="lazy">
+
+              <div class="image-nav-btn" onclick="nextImage(this)">
+                <svg viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </div>
+
+              <div class="image-indicators">
+                <div class="indicator-dot active" onclick="showImage(this, 0)"></div>
+                <div class="indicator-dot" onclick="showImage(this, 1)"></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <button class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+              <h3 class="product-title">Royal Blue Silk Saree</h3>
+              <p class="product-price">Rs. 32,000</p>
+            </div>
+          </div>
+
+          <!-- Product 6 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1594736797933-d0401ba2fe65?w=400&h=600&fit=crop&sat=30&hue=60"
+                alt="Emerald Garden Tissue Saree" class="active" loading="lazy">
+              <img
+                src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=400&h=600&fit=crop&sat=40&hue=280"
+                alt="Emerald Garden Tissue Saree - View 2" loading="lazy">
+
+              <div class="image-nav-btn" onclick="nextImage(this)">
+                <svg viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </div>
+
+              <div class="image-indicators">
+                <div class="indicator-dot active" onclick="showImage(this, 0)"></div>
+                <div class="indicator-dot" onclick="showImage(this, 1)"></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <button class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+              <h3 class="product-title">Emerald Garden Tissue Saree</h3>
+              <p class="product-price">Rs. 28,000</p>
+            </div>
+          </div>
+
+          <!-- Product 7 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=400&h=600&fit=crop&sat=40&hue=120"
+                alt="Turquoise Peacock Saree" class="active" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1610030469794-f02f25c4e2ca?w=400&h=600&fit=crop&hue=180"
+                alt="Turquoise Peacock Saree - View 2" loading="lazy">
+
+              <div class="image-nav-btn" onclick="nextImage(this)">
+                <svg viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </div>
+
+              <div class="image-indicators">
+                <div class="indicator-dot active" onclick="showImage(this, 0)"></div>
+                <div class="indicator-dot" onclick="showImage(this, 1)"></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <button class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+              <h3 class="product-title">Turquoise Peacock Saree</h3>
+              <p class="product-price">Rs. 30,000</p>
+            </div>
+          </div>
+
+          <!-- Product 8 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1594736797933-d0401ba2fe65?w=400&h=600&fit=crop&sat=50&hue=300"
+                alt="Violet Blossom Silk Saree" class="active" loading="lazy">
+              <img
+                src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=400&h=600&fit=crop&sat=30&hue=320"
+                alt="Violet Blossom Silk Saree - View 2" loading="lazy">
+
+              <div class="image-nav-btn" onclick="nextImage(this)">
+                <svg viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </div>
+
+              <div class="image-indicators">
+                <div class="indicator-dot active" onclick="showImage(this, 0)"></div>
+                <div class="indicator-dot" onclick="showImage(this, 1)"></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <button class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+              <h3 class="product-title">Violet Blossom Silk Saree</h3>
+              <p class="product-price">Rs. 27,000</p>
+            </div>
+          </div>
+
+          <!-- Product 9 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img src="https://images.unsplash.com/photo-1610030469794-f02f25c4e2ca?w=400&h=600&fit=crop&hue=40&sat=60"
+                alt="Golden Sunset Tissue Saree" class="active" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1594736797933-d0401ba2fe65?w=400&h=600&fit=crop&hue=50&sat=70"
+                alt="Golden Sunset Tissue Saree - View 2" loading="lazy">
+
+              <div class="image-nav-btn" onclick="nextImage(this)">
+                <svg viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </div>
+
+              <div class="image-indicators">
+                <div class="indicator-dot active" onclick="showImage(this, 0)"></div>
+                <div class="indicator-dot" onclick="showImage(this, 1)"></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <button class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+              <h3 class="product-title">Golden Sunset Tissue Saree</h3>
+              <p class="product-price">Rs. 29,000</p>
+            </div>
+          </div>
+
+          <!-- Product 10 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=400&h=600&fit=crop&hue=200&sat=40"
+                alt="Ocean Breeze Silk Saree" class="active" loading="lazy">
+              <img
+                src="https://images.unsplash.com/photo-1610030469794-f02f25c4e2ca?w=400&h=600&fit=crop&hue=220&sat=50"
+                alt="Ocean Breeze Silk Saree - View 2" loading="lazy">
+
+              <div class="image-nav-btn" onclick="nextImage(this)">
+                <svg viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </div>
+
+              <div class="image-indicators">
+                <div class="indicator-dot active" onclick="showImage(this, 0)"></div>
+                <div class="indicator-dot" onclick="showImage(this, 1)"></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <button class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+              <h3 class="product-title">Ocean Breeze Silk Saree</h3>
+              <p class="product-price">Rs. 31,000</p>
+            </div>
+          </div>
+
+
+          <!-- Product 11 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=400&h=600&fit=crop&hue=200&sat=40"
+                alt="Ocean Breeze Silk Saree" class="active" loading="lazy">
+              <img
+                src="https://images.unsplash.com/photo-1610030469794-f02f25c4e2ca?w=400&h=600&fit=crop&hue=220&sat=50"
+                alt="Ocean Breeze Silk Saree - View 2" loading="lazy">
+
+              <div class="image-nav-btn" onclick="nextImage(this)">
+                <svg viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </div>
+
+              <div class="image-indicators">
+                <div class="indicator-dot active" onclick="showImage(this, 0)"></div>
+                <div class="indicator-dot" onclick="showImage(this, 1)"></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <button class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+              <h3 class="product-title">Ocean Breeze Silk Saree</h3>
+              <p class="product-price">Rs. 31,000</p>
+            </div>
+          </div>
+
+
+          <!-- Product 12 -->
+          <div class="product-card">
+            <div class="product-image">
+              <img
+                src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?w=400&h=600&fit=crop&hue=200&sat=40"
+                alt="Ocean Breeze Silk Saree" class="active" loading="lazy">
+              <img
+                src="https://images.unsplash.com/photo-1610030469794-f02f25c4e2ca?w=400&h=600&fit=crop&hue=220&sat=50"
+                alt="Ocean Breeze Silk Saree - View 2" loading="lazy">
+
+              <div class="image-nav-btn" onclick="nextImage(this)">
+                <svg viewBox="0 0 24 24">
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
+              </div>
+
+              <div class="image-indicators">
+                <div class="indicator-dot active" onclick="showImage(this, 0)"></div>
+                <div class="indicator-dot" onclick="showImage(this, 1)"></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <button class="add-to-cart" onclick="addToCart(this)">Add to Cart</button>
+              <h3 class="product-title">Ocean Breeze Silk Saree</h3>
+              <p class="product-price">Rs. 31,000</p>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+
+
+
+
+    <!-- Marquee at the top -->
+    <div id="About">
+      <marquee class="marquee" behavior="scroll" direction="left" scrollamount="5">
+        ✨ Welcome to SixYardsByBhoomi - Embracing Tradition with Elegance ✨
+      </marquee>
+
+      <!-- Page Heading -->
+      <div class="page-heading">
+        <h1>✨ About Us ✨</h1>
+        <p>Weaving Stories, Traditions & Elegance</p>
+      </div>
+
+
+      <!-- About Us Section 1 (Left image, Right content) -->
+      <section class="about-section fade-in">
+        <div class="about-container">
+          <div class="about-media slide-left">
+            <img src="images/Sarii1.png" alt="Handwoven Saree" />
+          </div>
+
+          <div class="about-content slide-right">
+            <span class="badge">Our Story</span>
+            <h2>Crafting Traditions Into Timeless Sarees</h2>
+            <p class="lead">
+              At <strong>SixYardsByBhoomi</strong>, each saree is more than fabric — it’s a story woven by
+              artisans who have inherited their craft for generations. From Banarasi brocades to Kanjivaram
+              silks, we bring authentic weaves directly from the loom to your wardrobe.
+            </p>
+            <ul class="about-features">
+              <li><strong>Authenticity:</strong> 100% handwoven sarees sourced from weaving clusters.</li>
+              <li><strong>Elegance:</strong> Designs that blend heritage with modern taste.</li>
+              <li><strong>Trust:</strong> Thousands of women across India drape our sarees with pride.</li>
+            </ul>
+            <div class="about-cta">
+              <a href="#collections" class="btn-primary">Discover Our Sarees</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us Section 2 (Left content, Right image) -->
+      <section class="about-section alt fade-in">
+        <div class="about-container">
+          <div class="about-content slide-left">
+            <span class="badge">Our Promise</span>
+            <h2>Weaving Futures With Every Thread</h2>
+            <p class="lead">
+              Beyond fashion, we believe in preserving India’s textile heritage and empowering
+              artisan communities. Every saree you choose helps sustain livelihoods, support fair wages,
+              and keep handloom traditions alive.
+            </p>
+            <ul class="about-features">
+              <li><strong>Sustainable:</strong> Natural dyes & eco-conscious processes.</li>
+              <li><strong>Fair Trade:</strong> Direct partnerships with weaver families.</li>
+              <li><strong>Heritage:</strong> Each weave carries a legacy of culture and art.</li>
+            </ul>
+            <div class="about-cta">
+              <a href="#contact" class="btn-outline">Get in Touch</a>
+            </div>
+          </div>
+
+          <div class="about-media slide-right">
+            <img src="images/options.avif" alt="Indian Saree Weaving" />
+          </div>
+        </div>
+      </section>
+      <!-- Cards Section -->
+      <section class="cards-section fade-in">
+
+        <div class="section-heading">
+          <h2>✨ Our Exclusive Collections ✨</h2>
+          <p>Handpicked sarees that blend heritage, luxury, and timeless beauty.</p>
+        </div>
+
+        <div class="cards-container">
+
+          <!-- Card 1 -->
+          <div class="info-card">
+            <img src="images/photo-1597371140946-cfd3dd5a76b9.avif" alt="Heritage Sarees">
+            <div class="card-content">
+              <h3>Heritage Weaves</h3>
+              <p>
+                Explore sarees that celebrate India’s cultural richness. Each weave is crafted
+                with precision and timeless artistry passed down generations.
+              </p>
+              <a href="#heritage" class="btn-primary">Explore More</a>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="info-card">
+            <img src="images/sarii3.png" alt="Luxury Sarees">
+            <div class="card-content">
+              <h3>Luxury Collection</h3>
+              <p>
+                Indulge in sarees that blend elegance with modern sophistication — perfect
+                for weddings, festivities, and grand occasions.
+              </p>
+              <a href="#luxury" class="btn-outline">Shop Now</a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Featured Products Section -->
+      <section class="featured-products fade-in">
+        <div class="section-heading">
+          <h2>🌸 Upcoming Products 🌸</h2>
+          <p>Explore our handpicked sarees crafted with love & tradition.</p>
+        </div>
+
+        <div class="product-showcase">
+          <div class="details">
+            <h2 id="title"></h2>
+            <p id="desc"></p>
+            <span id="price"></span>
+            <button class="btn-primary">Add to Cart</button>
+          </div>
+          <div class="image-box">
+            <img id="productImg" src="" alt="saree">
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+
+    <!-- Marquee at the top -->
+    <marquee class="marquee" behavior="scroll" direction="left" scrollamount="5">
+      ✨ Limited Offer !! Ganesh Visersion !!✨        ✨ Limited Offer !! Ganesh Visersion !!✨
+    </marquee>
+
+    <div id="pvt">
+
+      <header class="policy-header">
+        <h1>Privacy Policy</h1>
+        <p class="last-revised">Last Revised: September 1, 2025</p>
+      </header>
+
+      <main class="policy-container">
+
+        <section>
+          <h2>Welcome</h2>
+          <p>
+            At <strong>SixYardsByBhoomi</strong>, we value the trust you place in us.
+            This Privacy Policy outlines how we collect, use, and protect your personal
+            information when you shop our collection of timeless sarees.
+          </p>
+        </section>
+
+        <section>
+          <h2>Information We Collect</h2>
+          <p>When you interact with us, we may collect:</p>
+          <ul>
+            <li>Personal details (name, email, contact number, shipping address)</li>
+            <li>Payment information (processed securely via trusted gateways)</li>
+            <li>Browsing behavior (through cookies and analytics)</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>How We Use Your Information</h2>
+          <ul>
+            <li>To process and deliver your saree orders</li>
+            <li>To improve your shopping experience</li>
+            <li>To send updates, promotions, and special offers</li>
+            <li>To ensure payment security and fraud prevention</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Data Security</h2>
+          <p>
+            Your privacy and security are our top priority.
+            We use advanced encryption protocols, firewalls, and secure servers
+            to safeguard your personal and payment information against unauthorized access.
+            Regular audits ensure that your data remains protected.
+          </p>
+        </section>
+        <section>
+          <h2>Policy Updates</h2>
+          <p>
+            We may update this Privacy Policy from time to time to reflect changes in our practices
+            or legal requirements. Any updates will be posted on this page with the revised date.
+            We encourage you to review this policy periodically.
+          </p>
+        </section>
+
+
+        <section>
+          <h2>Cookies</h2>
+          <p>
+            We use cookies to provide a personalized shopping journey.
+            You can manage or disable cookies through your browser settings.
+          </p>
+        </section>
+
+        <section>
+          <h2>Your Rights</h2>
+          <p>
+            You can request to access, update, or delete your data anytime by contacting us.
+            Email us at <strong>info@sixyardsbybhoomi.com</strong>.
+          </p>
+        </section>
+
+        <section>
+          <h2>Contact Us</h2>
+          <p>
+            For questions about this policy, reach us at: <br>
+            📧 <strong>info@sixyardsbybhoomi.com</strong> <br>
+            📞 <strong>+91 98765 43210</strong>
+          </p>
+        </section>
+    </div>
+
+    </main>
+
+
+
+
+    <div id="footer-container"></div>
+
+
+  </div>
+
+  <script>
+    fetch("navbar.html")
+      .then((res) => res.text())
+      .then((data) => {
+        document.getElementById("navbar-container").innerHTML = data;
+
+        // Load CSS
+        const link = document.createElement("link");
+        link.rel = "stylesheet";
+        link.href = "navbar.css";
+        document.head.appendChild(link);
+
+        // Load JS after a short delay
+        setTimeout(() => {
+          const script = document.createElement("script");
+          script.src = "navbar.js";
+          document.body.appendChild(script);
+        }, 100);
+      });
+    fetch("saree5.html")
+      .then((res) => res.text())
+      .then((data) => {
+        document.getElementById("saree").innerHTML = data;
+
+        // Load Footer CSS
+        const footerCSS = document.createElement("link");
+        footerCSS.rel = "stylesheet";
+        footerCSS.href = "footer.css";
+        document.head.appendChild(footerCSS);
+
+        // Load Footer JS after a short delay
+        setTimeout(() => {
+          const footerJS = document.createElement("script");
+          footerJS.src = "footer.js";
+          document.body.appendChild(footerJS);
+        }, 100);
+      })
+      .catch((error) => {
+        console.error("Error loading footer:", error);
+      });
+
+    fetch("footer.html")
+      .then((res) => res.text())
+      .then((data) => {
+        document.getElementById("footer-container").innerHTML = data;
+
+        // Load Footer CSS
+        const footerCSS = document.createElement("link");
+        footerCSS.rel = "stylesheet";
+        footerCSS.href = "footer.css";
+        document.head.appendChild(footerCSS);
+
+        // Load Footer JS after a short delay
+        setTimeout(() => {
+          const footerJS = document.createElement("script");
+          footerJS.src = "footer.js";
+          document.body.appendChild(footerJS);
+        }, 100);
+      })
+      .catch((error) => {
+        console.error("Error loading footer:", error);
+      });
+
+
+
+
+    const products = [
+      {
+        title: "Banarasi Silk Saree",
+        desc: "This elegant silk saree features a rich golden zari border, adding a royal charm to your look. Crafted with fine weaving and soft texture, it is perfect for weddings, festive occasions, and traditional gatherings. Pair it with matching jewelry to complete the timeless heritage style.",
+        price: "₹2499",
+        img: "images/sarii1.png"
+      },
+      {
+        title: "Kanjivaram Saree",
+        desc: "This handwoven saree showcases rich traditional patterns intricately crafted by skilled artisans. The soft silk finish gives it a luxurious drape, making it comfortable yet regal. Perfect for weddings, festive celebrations, and cultural events, this saree beautifully blends timeless tradition with modern grace.",
+        price: "₹3999",
+        img: "images/sadi2.webp"
+      },
+      {
+        title: "Chiffon Saree",
+        desc: "This lightweight chiffon saree is designed for effortless elegance, making it ideal for parties, evening outings, and casual gatherings. Its soft flowy texture ensures a graceful drape, while the subtle sheen adds a touch of charm. Pair it with minimal jewelry for a chic and sophisticated look.",
+        price: "₹1599",
+        img: "images/sarii3.png"
+      }
+    ];
+
+    let index = 0;
+
+    function updateProduct() {
+      document.getElementById("title").innerText = products[index].title;
+      document.getElementById("desc").innerText = products[index].desc;
+      document.getElementById("price").innerText = products[index].price;
+      document.getElementById("productImg").src = products[index].img;
+      index = (index + 1) % products.length;
+    }
+
+    setInterval(updateProduct, 2000);
+    updateProduct();
+
+  </script>
+
+
+
+  </script>
+  <script src="https://unpkg.com/imagesloaded@5/imagesloaded.pkgd.min.js"></script>
+
+  <!-- <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.js"></script> -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+    integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="script.js"></script>
+  <script src="loader.js"></script>
+</body>
+
+</html>
